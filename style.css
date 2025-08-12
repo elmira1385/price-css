@@ -1,37 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inder&display=swap');
 *{
-    padding: 0%;
-    margin: 0%;
+    padding: 0;
+    margin: 0;
     box-sizing: border-box;
 }
 body{
-    background-color: rgb(247, 247, 255);
+
     text-align: center;
+    background-image: url("https://app13.farshadjohnm.ir/bg-top.svg"),url("https://app13.farshadjohnm.ir/bg-bottom.svg");
+   background-repeat:no-repeat;
+   background-position: top right,bottom left;
+   font-family: ui-sans-serif,Inder;
+   
 }
 h1{
     text-align: center;
     color: rgb(111 115 144 ) ;
+    padding-top: 90px;
+    padding-bottom: 90px;
 }
 .cell1{
 display: inline-block;
-background-color: #fff;
-padding: 50px;
+background-color:#f7f7ff;
+padding: 3rem;
+border-radius: 6px;
+
+
+}
+.cell2{
+display: inline-block;
+background-color: rgb(155 159 238 );
+padding: 3rem;
+border-radius: 6px;
+
+}
+.cell3{
+    display: inline-block;
+background-color:#f7f7ff;
+padding: 3rem;
+border-radius: 6px;
 }
 h2{
+   
     font-weight: bold;
     color: rgb(111 115 144 ) ;
+    font-size: 20px;
 }
 p{
-    font-size:50px ;
+    font-size:70px ;
     font-weight: bold;
-     color: rgb(111 115 144 ) ;
+     color:rgb(78, 80, 97) ;
+     padding-top: 17px;
+     padding-bottom: 20px;
 }
 span{
-    font-size: small;
+    font-size: 15px;
     font-weight: bold;
     color: rgb(111 115 144 ) ;
     
 }
-hr{
+  hr{
     color: #6b6b83;
     height:0px;
     border-width: 0;
@@ -42,6 +70,67 @@ hr{
 }
 .button1{
 margin: 10px 10px;
-background-color: #9B9FEE;
+background-color: rgb(155 159 238 );
+padding: 15px 60px 15px 60px;
+border-radius: 8px;
+color: aliceblue;
+border-color: aliceblue;
+font-size:15px ;
+font-weight:600;
+margin-top: 20px;
+
 
 }
+.button1:hover{
+    background-color: white;
+    color:rgb(155 159 238 ) ;
+    
+}
+.button2{
+margin: 10px 10px;
+background-color: white;
+padding: 15px 60px 15px 60px;
+border-radius: 8px;
+color: rgb(155 159 238 );
+border-color: aliceblue;
+font-size:15px ;
+font-weight:600;
+margin-top: 20px;
+margin-bottom: 30px;
+
+}
+ .button2:hover{
+    background-color:rgb(155 159 238 );
+    color:white ;
+    
+}
+ #Professional{
+    
+     padding-bottom:20px;
+    font-weight: bold;
+    color: white ;
+    font-size: 20px;
+}
+#price{
+font-size:70px ;
+    font-weight: bold;
+     color:white ;
+     padding-top: 17px;
+     padding-bottom: 20px;
+}
+.sp2{
+font-size: 15px;
+    font-weight: bold;
+    color: white ;
+
+}
+.cell2 hr {
+color: white;
+    height:0px;
+    border-width: 0;
+    border-top-width:1px ;
+    border-style: double;
+    margin: 10px 10px;
+
+}
+
